@@ -1,0 +1,39 @@
+{
+  "name": "Парикмахерская — Онлайн-запись",
+  "short_name": "Парикмахерская",
+  "description": "Онлайн-запись в парикмахерскую. Выберите услугу, мастера и удобное время.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait-primary",
+  "categories": ["beauty", "lifestyle"],
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Записаться",
+      "url": "/booking",
+      "description": "Быстрая запись на услугу"
+    },
+    {
+      "name": "Мои записи",
+      "url": "/appointments",
+      "description": "Просмотр предстоящих записей"
+    }
+  ]
+}
